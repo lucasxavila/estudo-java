@@ -1,5 +1,8 @@
 package Sintaxe.Escopo;
 
+// Escopo define onde uma variável ou método pode ser acessado
+//  e por quanto tempo ela existe durante a execução do programa
+
 /*
     class {
         //escopo global ou de classe

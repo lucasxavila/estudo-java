@@ -32,7 +32,7 @@ public class Variaveis {
         int numeroum = 1; // ou numeroUm
         int longo = 1;
 
-        // Variáveis Imutáveis
+        // Variáveis Imutáveis -> Constantes
         /*
             obs:
             - a nomenclatura padrão é tudo MAIÚSCULO e separada por _
@@ -50,3 +50,11 @@ public class Variaveis {
         anoFabricacao = 2022; // não repete o tipo da variável
     }
 }
+
+/*
+    Diferença de Variáveis Imutáveis e Constantes
+    - Constante: é um valor fixo, definido na escrita ou compilação do código,
+    que não muda durante a execução do programa (como o valor de PI).
+    - Variável imutável: é uma variável cujo vínculo ou dado não pode ser reatribuído
+    ou alterado depois de criado, mas o valor em si pode ser calculado ou definido em tempo de execução
+*/
