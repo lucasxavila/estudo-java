@@ -1,0 +1,15 @@
+if: Executa se a condição for verdadeira.
+else: Executa se a condição do if for falsa.
+
+Estrutura:
+if (condição) {
+    // LÓGICA AQUI
+}
+else {
+    // LÓGICA AQUI
+}
+
+ternário (? :): Um if-else resumido em uma linha.
+
+Estrutura:
+var variavel = valor da variável ? true : false

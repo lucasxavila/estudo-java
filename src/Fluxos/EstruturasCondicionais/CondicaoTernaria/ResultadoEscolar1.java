@@ -1,0 +1,12 @@
+package Fluxos.EstruturasCondicionais.CondicaoTernaria;
+
+// mesmo estudado em: src\Operadores\Ternario\Ternario.java
+
+// Cenário 1 - Composta
+public class ResultadoEscolar1 {
+    public static void main(String[] args) {
+        int nota = 7;
+        String resultado = nota >=7 ? "Aprovado" : "Reprovado";
+        System.out.println(resultado);
+    }
+}
